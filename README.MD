@@ -19,7 +19,7 @@ yang tersimpan di perangkat sendiri — tanpa akun, tanpa server perantara, tanp
 
 ## Tentang
 
-SoraNema adalah aplikasi pelacak anime pribadi: katalog, detail, episode, dan progres menonton, dengan seluruh data tersimpan di perangkat sendiri. Tidak ada akun, tidak ada server perantara antara perangkat dan sumber katalog; data pribadi tidak pernah meninggalkan perangkat.
+SoraNema adalah pelacak anime lokal yang mengutamakan privasi. Jelajahi katalog, kelola daftar episode, dan lacak progres menonton langsung di perangkat Anda. Tanpa akun, tanpa server perantara, dan tanpa pelacakan. Data Anda tidak pernah meninggalkan perangkat. Pengalaman yang murni, aman, dan bebas iklan.
 
 ## SoraHane (Windows)
 
